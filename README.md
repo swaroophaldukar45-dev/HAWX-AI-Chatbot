@@ -145,3 +145,8 @@ npm test
    - **Document / Image Analysis** with uploaded PDF/XLSX/Image preview and markdown tables/code blocks.
    - **Full-Screen Start Voice Mode** showing the glowing orb in Listening/Speaking state.
    - **Sidebar Navigation** displaying pinned chats, Saved Chats, Projects, and Settings.
+## 🌐 Try HAWX Live
+
+**Experience HAWX AI directly in your browser!**
+
+🚀 [Launch HAWX AI Chatbot](https://hawx-ai-chatbot.onrender.com)
