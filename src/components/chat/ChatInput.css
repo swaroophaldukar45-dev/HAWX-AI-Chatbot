@@ -1,0 +1,261 @@
+.hawx-input-wrapper {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0.35rem 1rem 0.75rem;
+}
+
+.hawx-attachment-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 0.55rem;
+}
+
+.hawx-attachment-preview {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.38rem 0.55rem;
+  border-radius: 12px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  max-width: 245px;
+}
+
+.hawx-attachment-thumb {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.hawx-attachment-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: var(--bg-badge);
+  color: var(--accent-cyan);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hawx-attachment-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.hawx-attachment-name {
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hawx-attachment-size {
+  font-size: 0.69rem;
+  color: var(--text-muted);
+}
+
+.hawx-attachment-remove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.hawx-attachment-remove:hover {
+  background: rgba(244, 63, 94, 0.16);
+  color: var(--danger);
+}
+
+.hawx-voice-typing-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.42rem 0.78rem;
+  margin-bottom: 0.45rem;
+  border-radius: 12px;
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid var(--border-accent);
+  font-size: 0.8rem;
+  color: var(--accent-cyan);
+}
+
+.hawx-voice-pulse-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 9999px;
+  background: var(--danger);
+  animation: hawxRecordPulse 1s infinite;
+}
+
+.hawx-voice-stop-pill {
+  margin-left: auto;
+  border: 1px solid var(--border-accent);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border-radius: 9999px;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.hawx-input-box {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.45rem;
+  padding: 0.55rem 0.65rem;
+  border-radius: 20px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-soft);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hawx-input-box:focus-within {
+  border-color: var(--accent-cyan);
+  box-shadow: var(--shadow-glow), var(--shadow-soft);
+}
+
+.hawx-input-left-actions,
+.hawx-input-right-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  flex-shrink: 0;
+}
+
+.hawx-icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.hawx-icon-btn:hover:not(:disabled) {
+  background: var(--bg-surface-hover);
+  color: var(--text-primary);
+}
+
+.hawx-icon-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.hawx-icon-btn-recording {
+  background: rgba(244, 63, 94, 0.16) !important;
+  color: var(--danger) !important;
+  border-color: rgba(244, 63, 94, 0.4) !important;
+}
+
+.hawx-textarea {
+  flex: 1;
+  border: none;
+  background: transparent;
+  resize: none;
+  outline: none;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  padding: 0.42rem 0.35rem;
+  max-height: 180px;
+  min-height: 36px;
+}
+
+.hawx-textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.hawx-start-voice-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 36px;
+  padding: 0 0.85rem;
+  border-radius: 12px;
+  border: 1px solid var(--border-accent);
+  background: var(--bg-badge);
+  color: var(--text-primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.hawx-start-voice-btn:hover {
+  background: var(--accent-gradient);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 4px 16px rgba(139, 92, 246, 0.35);
+}
+
+.hawx-send-btn {
+  width: 38px;
+  height: 36px;
+  border-radius: 12px;
+  border: none;
+  background: var(--accent-gradient);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.hawx-send-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.hawx-send-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.hawx-stop-btn {
+  background: var(--danger);
+}
+
+.hawx-input-footnote {
+  text-align: center;
+  margin-top: 0.4rem;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+@keyframes hawxRecordPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.25); }
+}
+
+@media (max-width: 640px) {
+  .hawx-input-wrapper {
+    padding: 0.25rem 0.6rem 0.6rem;
+  }
+  .hawx-start-voice-btn span {
+    display: none;
+  }
+  .hawx-start-voice-btn {
+    width: 36px;
+    padding: 0;
+    justify-content: center;
+  }
+}

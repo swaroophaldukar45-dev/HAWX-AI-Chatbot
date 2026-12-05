@@ -1,0 +1,117 @@
+.hawx-share-mode-tabs {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.hawx-share-tab {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.hawx-share-tab.active {
+  background: var(--bg-badge);
+  border-color: var(--border-accent);
+  color: var(--accent-cyan);
+}
+
+.hawx-share-message-picker {
+  max-height: 185px;
+  overflow-y: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.hawx-share-msg-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  padding: 0.35rem 0.4rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hawx-share-msg-check:hover {
+  background: var(--bg-surface-hover);
+}
+
+.hawx-share-link-box {
+  padding: 0.75rem;
+  border-radius: 12px;
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.hawx-share-temp-note {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.hawx-share-link-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.hawx-share-url-input {
+  flex: 1;
+  min-width: 190px;
+  padding: 0.48rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-accent);
+  background: var(--bg-input);
+  font-size: 0.82rem;
+}
+
+.hawx-share-error {
+  margin-top: 0.45rem;
+  font-size: 0.8rem;
+  color: var(--danger);
+}
+
+.hawx-share-targets {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.hawx-share-target-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.65rem 0.6rem;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.hawx-share-target-btn:hover:not(:disabled) {
+  background: var(--bg-surface-hover);
+  border-color: var(--accent-cyan);
+  text-decoration: none;
+}
+
+@media (max-width: 520px) {
+  .hawx-share-targets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

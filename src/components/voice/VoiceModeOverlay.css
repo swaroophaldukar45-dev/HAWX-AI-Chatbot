@@ -1,0 +1,215 @@
+.hawx-voice-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: radial-gradient(
+    circle at 50% 35%,
+    rgba(30, 41, 82, 0.96),
+    rgba(6, 10, 22, 0.99) 70%
+  );
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem 1.5rem;
+  animation: hawxFadeIn 0.25s ease-out;
+}
+
+.hawx-voice-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hawx-voice-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #93c5fd;
+}
+
+.hawx-voice-exit-x {
+  width: 38px;
+  height: 38px;
+  border-radius: 9999px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: rgba(255, 255, 255, 0.06);
+  color: #f8fafc;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.hawx-voice-exit-x:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.hawx-voice-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.1rem;
+  max-width: 720px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hawx-voice-orb-stage {
+  cursor: pointer;
+}
+
+.hawx-voice-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.42rem 1rem;
+  border-radius: 9999px;
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(103, 232, 249, 0.38);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.hawx-voice-status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 9999px;
+  background: #38bdf8;
+}
+
+.hawx-voice-status-badge.phase-listening .hawx-voice-status-dot {
+  background: #38bdf8;
+  box-shadow: 0 0 12px #38bdf8;
+}
+
+.hawx-voice-status-badge.phase-thinking .hawx-voice-status-dot {
+  background: #a855f7;
+  box-shadow: 0 0 12px #a855f7;
+}
+
+.hawx-voice-status-badge.phase-speaking .hawx-voice-status-dot {
+  background: #f472b6;
+  box-shadow: 0 0 12px #f472b6;
+}
+
+.hawx-voice-status-badge.phase-error .hawx-voice-status-dot {
+  background: #f43f5e;
+}
+
+.hawx-voice-error-box {
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  background: rgba(244, 63, 94, 0.16);
+  border: 1px solid rgba(244, 63, 94, 0.45);
+  color: #fecdd3;
+  font-size: 0.86rem;
+  max-width: 520px;
+}
+
+.hawx-voice-transcripts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-height: 24vh;
+  overflow-y: auto;
+  width: 100%;
+  padding: 0 0.5rem;
+}
+
+.hawx-voice-line {
+  padding: 0.65rem 1rem;
+  border-radius: 14px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.hawx-voice-line.user {
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.hawx-voice-line.assistant {
+  background: rgba(139, 92, 246, 0.16);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.hawx-voice-line .label {
+  font-weight: 700;
+  color: #7dd3fc;
+  margin-right: 0.3rem;
+}
+
+.hawx-voice-controls-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.hawx-voice-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.hawx-voice-ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.68rem 1.15rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.hawx-voice-ctrl-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+  transform: translateY(-1px);
+}
+
+.hawx-voice-ctrl-btn.warn {
+  background: rgba(245, 158, 11, 0.24);
+  border-color: rgba(245, 158, 11, 0.55);
+}
+
+.hawx-voice-ctrl-btn.interrupt {
+  background: rgba(168, 85, 247, 0.28);
+  border-color: rgba(192, 132, 252, 0.6);
+}
+
+.hawx-voice-ctrl-btn.primary {
+  background: linear-gradient(135deg, #0284c7, #7c3aed);
+  border-color: transparent;
+}
+
+.hawx-voice-ctrl-btn.danger {
+  background: rgba(244, 63, 94, 0.24);
+  border-color: rgba(244, 63, 94, 0.5);
+}
+
+.hawx-voice-ctrl-btn.exit {
+  background: #e11d48;
+  border-color: transparent;
+}
+
+.hawx-voice-tech-note {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  text-align: center;
+}

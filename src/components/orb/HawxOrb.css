@@ -1,0 +1,106 @@
+.hawx-orb-container {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  user-select: none;
+}
+
+.hawx-orb-glow-backdrop {
+  position: absolute;
+  inset: 8%;
+  border-radius: 9999px;
+  background: radial-gradient(
+    circle at 38% 32%,
+    rgba(103, 232, 249, 0.42),
+    rgba(139, 92, 246, 0.34) 48%,
+    rgba(244, 114, 182, 0.25) 75%,
+    transparent 100%
+  );
+  filter: blur(18px);
+  pointer-events: none;
+  transition: transform 0.35s ease, opacity 0.35s ease, filter 0.35s ease;
+}
+
+.hawx-orb-theme-light .hawx-orb-glow-backdrop {
+  background: radial-gradient(
+    circle at 40% 35%,
+    rgba(56, 189, 248, 0.35),
+    rgba(124, 58, 237, 0.28) 52%,
+    rgba(236, 72, 153, 0.2) 78%,
+    transparent 100%
+  );
+  filter: blur(14px);
+}
+
+.hawx-orb-state-listening .hawx-orb-glow-backdrop {
+  animation: hawxPulseGlow 1.5s ease-in-out infinite;
+}
+
+.hawx-orb-state-thinking .hawx-orb-glow-backdrop {
+  animation: hawxThinkGlow 1.1s ease-in-out infinite alternate;
+}
+
+.hawx-orb-state-speaking .hawx-orb-glow-backdrop {
+  animation: hawxSpeakGlow 0.65s ease-in-out infinite alternate;
+}
+
+.hawx-orb-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  animation: hawxFloat 4s ease-in-out infinite;
+}
+
+.hawx-orb-fallback-svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 0 14px rgba(103, 232, 249, 0.5));
+}
+
+@keyframes hawxFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes hawxPulseGlow {
+  0%, 100% {
+    transform: scale(0.95);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(1.16);
+    opacity: 1;
+  }
+}
+
+@keyframes hawxThinkGlow {
+  0% {
+    transform: scale(0.98) rotate(0deg);
+    opacity: 0.78;
+    filter: blur(16px);
+  }
+  100% {
+    transform: scale(1.14) rotate(25deg);
+    opacity: 1;
+    filter: blur(22px);
+  }
+}
+
+@keyframes hawxSpeakGlow {
+  0% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1.22);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-server/
+.env
+*.local
+data/shares.json
+.DS_Store
+Thumbs.db

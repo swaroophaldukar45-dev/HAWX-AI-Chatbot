@@ -1,0 +1,59 @@
+.hawx-find-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.75rem;
+  background: var(--bg-surface-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+  z-index: 15;
+}
+
+.hawx-find-icon {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.hawx-find-input {
+  flex: 1;
+  min-width: 140px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-input);
+  border-radius: 8px;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.86rem;
+  outline: none;
+}
+
+.hawx-find-input:focus {
+  border-color: var(--accent-cyan);
+}
+
+.hawx-find-count {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  min-width: 48px;
+  text-align: center;
+}
+
+.hawx-find-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.hawx-find-nav-btn:hover:not(:disabled) {
+  background: var(--bg-surface-hover);
+  color: var(--text-primary);
+}
+
+.hawx-find-nav-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
