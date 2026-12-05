@@ -16,7 +16,7 @@ import {
 
 export function getGroqConfig() {
   const apiKey = (process.env.GROQ_API_KEY || '').trim();
-  const model = (process.env.GROQ_MODEL || 'llama-3.3-70b-versatile').trim();
+  const model = (process.env.GROQ_MODEL || 'openai/gpt-oss-120b').trim();
   const visionModel = (
     process.env.GROQ_VISION_MODEL || 'meta-llama/llama-4-scout-17b-16e-instruct'
   ).trim();
@@ -47,8 +47,7 @@ function buildGroqSystemInstruction(options: {
     const formatted = options.liveSearchResults
       .map(
         (r, i) =>
-          `[${i + 1}] ${r.title}\nURL: ${r.url}\nDomain: ${r.domain}${
-            r.publishedDate ? `\nPublished: ${r.publishedDate}` : ''
+          `[${i + 1}] ${r.title}\nURL: ${r.url}\nDomain: ${r.domain}${r.publishedDate ? `\nPublished: ${r.publishedDate}` : ''
           }\nSnippet: ${r.snippet}`
       )
       .join('\n\n');
@@ -82,9 +81,8 @@ function attachmentToTextSummary(att: ProcessedAttachment): string {
   if (att.extractedText) {
     return `[Attached File: ${att.name} (${att.extension.toUpperCase()})]\n${att.extractedText}`;
   }
-  return `[Attached File: ${att.name} (${att.mimeType}) - ${
-    att.extractionNote || 'No extracted text available'
-  }]`;
+  return `[Attached File: ${att.name} (${att.mimeType}) - ${att.extractionNote || 'No extracted text available'
+    }]`;
 }
 
 function toGroqMessages(
