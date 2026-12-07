@@ -376,12 +376,24 @@
     top: 0;
     left: 0;
     bottom: 0;
-    width: 292px;
+    height: 100dvh;
+    width: min(84vw, 310px);
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
     transform: translateX(0);
   }
 
   .hawx-sidebar.collapsed {
-    width: 292px;
+    width: min(84vw, 310px);
     transform: translateX(-100%);
+  }
+
+  .hawx-search-input {
+    font-size: 16px;
+    height: 40px;
+  }
+
+  .hawx-nav-item-btn {
+    padding: 0.62rem 0.5rem;
   }
 }

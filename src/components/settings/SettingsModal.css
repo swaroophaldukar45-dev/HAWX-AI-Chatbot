@@ -107,3 +107,12 @@
   line-height: 1.48;
   font-size: 0.76rem;
 }
+
+@media (max-width: 640px) {
+  .hawx-select {
+    font-size: 16px;
+  }
+  .hawx-setting-group.row {
+    flex-wrap: wrap;
+  }
+}

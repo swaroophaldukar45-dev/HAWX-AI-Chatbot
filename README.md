@@ -122,6 +122,12 @@ npm run dev
 ```
 Open **http://localhost:5173** in Chrome or Edge (recommended for full Web Speech API voice features).
 
+### Mobile Phone Access (Same Wi-Fi / LAN)
+`vite.config.ts` binds with `host: true`, so Vite prints a **Network** URL (e.g., `http://192.168.x.x:5173`) when `npm run dev` starts:
+- Open that `http://<your-PC-IP>:5173` URL on your iPhone or Android phone on the same Wi-Fi network (ensure Windows Firewall allows port `5173` if prompted).
+- **Camera on Mobile HTTP**: Even over plain `http://` LAN, HAWX's Camera Modal provides an **Open Phone Camera** fallback (`<input capture>`) that launches your phone's native camera.
+- **Live `getUserMedia` Camera Preview & Voice Mic**: Mobile browsers require a secure `HTTPS` context (or `localhost`) for live WebRTC camera preview and `SpeechRecognition` voice input. For full live voice/camera preview on a phone, serve behind HTTPS (e.g., Cloudflare Tunnel, ngrok, or reverse proxy).
+
 ### 5. Build & Run in Production Mode
 ```bash
 npm run build

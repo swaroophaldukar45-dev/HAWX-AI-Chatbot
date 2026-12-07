@@ -104,3 +104,25 @@
     opacity: 1;
   }
 }
+
+@media (max-width: 640px) {
+  .hawx-orb-size-lg {
+    width: min(168px, 44vw) !important;
+    height: min(168px, 44vw) !important;
+  }
+  .hawx-orb-size-xl {
+    width: min(220px, 56vw) !important;
+    height: min(220px, 56vw) !important;
+  }
+}
+
+@media (max-height: 700px) and (max-width: 640px) {
+  .hawx-orb-size-lg {
+    width: 132px !important;
+    height: 132px !important;
+  }
+  .hawx-orb-size-xl {
+    width: 176px !important;
+    height: 176px !important;
+  }
+}

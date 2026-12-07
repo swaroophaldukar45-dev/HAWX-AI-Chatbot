@@ -15,6 +15,7 @@ export const CameraModal: React.FC<CameraModalProps> = ({
   onCaptureFile,
 }) => {
   const videoRef = useRef<HTMLVideoElement>(null);
+  const nativeCameraInputRef = useRef<HTMLInputElement>(null);
   const streamRef = useRef<MediaStream | null>(null);
   const [facingMode, setFacingMode] = useState<'user' | 'environment'>('environment');
   const [capturedDataUrl, setCapturedDataUrl] = useState<string | null>(null);
@@ -133,16 +134,40 @@ export const CameraModal: React.FC<CameraModalProps> = ({
         </div>
 
         <div className="hawx-modal-body">
+          <input
+            ref={nativeCameraInputRef}
+            type="file"
+            accept="image/*"
+            capture={facingMode}
+            style={{ display: 'none' }}
+            onChange={(e) => {
+              const file = e.target.files?.[0];
+              if (file) {
+                onCaptureFile(file);
+                e.target.value = '';
+                onClose();
+              }
+            }}
+          />
           {errorMsg ? (
             <div className="hawx-camera-error">
               <p>{errorMsg}</p>
-              <button
-                type="button"
-                className="hawx-btn-secondary"
-                onClick={() => startCamera(facingMode)}
-              >
-                Retry Camera
-              </button>
+              <div style={{ display: 'flex', gap: '0.6rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+                <button
+                  type="button"
+                  className="hawx-btn-secondary"
+                  onClick={() => startCamera(facingMode)}
+                >
+                  Retry Camera
+                </button>
+                <button
+                  type="button"
+                  className="hawx-btn-primary"
+                  onClick={() => nativeCameraInputRef.current?.click()}
+                >
+                  Open Phone Camera
+                </button>
+              </div>
             </div>
           ) : (
             <div className="hawx-camera-viewport">

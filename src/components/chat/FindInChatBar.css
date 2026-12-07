@@ -57,3 +57,13 @@
   opacity: 0.35;
   cursor: not-allowed;
 }
+
+@media (max-width: 640px) {
+  .hawx-find-bar {
+    flex-wrap: wrap;
+    padding: 0.45rem 0.6rem;
+  }
+  .hawx-find-input {
+    font-size: 16px;
+  }
+}

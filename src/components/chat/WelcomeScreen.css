@@ -130,7 +130,21 @@
 }
 
 @media (max-width: 580px) {
+  .hawx-welcome {
+    padding: 0.9rem 0.75rem 1.25rem;
+  }
+  .hawx-welcome-hero {
+    margin-bottom: 1.15rem;
+  }
+  .hawx-welcome-desc {
+    font-size: 0.86rem;
+    line-height: 1.48;
+  }
   .hawx-suggestions-grid {
     grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+  .hawx-suggestion-card {
+    padding: 0.8rem 0.85rem;
   }
 }

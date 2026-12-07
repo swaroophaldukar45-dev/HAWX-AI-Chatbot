@@ -11,7 +11,7 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 1.25rem 1.5rem 1.5rem;
+  padding: max(1rem, env(safe-area-inset-top)) 1.25rem max(1.25rem, env(safe-area-inset-bottom));
   animation: hawxFadeIn 0.25s ease-out;
 }
 
@@ -212,4 +212,23 @@
   font-size: 0.75rem;
   color: #94a3b8;
   text-align: center;
+}
+
+@media (max-width: 640px) {
+  .hawx-voice-overlay {
+    padding: max(0.85rem, env(safe-area-inset-top)) 0.9rem max(1rem, env(safe-area-inset-bottom));
+  }
+  .hawx-voice-center {
+    gap: 0.75rem;
+  }
+  .hawx-voice-controls {
+    gap: 0.55rem;
+  }
+  .hawx-voice-ctrl-btn {
+    padding: 0.65rem 1rem;
+    font-size: 0.84rem;
+  }
+  .hawx-voice-transcripts {
+    max-height: 20dvh;
+  }
 }

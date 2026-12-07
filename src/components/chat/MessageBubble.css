@@ -311,7 +311,25 @@
 
 @media (max-width: 720px) {
   .hawx-msg-bubble {
-    max-width: 92%;
+    max-width: 94%;
     padding: 0.78rem 0.95rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .hawx-msg-row-assistant {
+    flex-direction: column;
+    gap: 0.42rem;
+  }
+  .hawx-msg-row-assistant .hawx-msg-bubble {
+    max-width: 100%;
+    width: 100%;
+  }
+  .hawx-msg-row-user .hawx-msg-bubble {
+    max-width: 90%;
+  }
+  .hawx-msg-image-card,
+  .hawx-msg-image-preview {
+    max-width: 100%;
   }
 }

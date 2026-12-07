@@ -555,7 +555,7 @@ export const HawxOrb: React.FC<HawxOrbProps> = ({
 
   return (
     <div
-      className={`hawx-orb-container hawx-orb-state-${state} hawx-orb-theme-${theme} ${className}`}
+      className={`hawx-orb-container hawx-orb-size-${size} hawx-orb-state-${state} hawx-orb-theme-${theme} ${className}`}
       style={{ width: pxSize, height: pxSize }}
       role="img"
       aria-label={`HAWX holographic orb (${state})`}

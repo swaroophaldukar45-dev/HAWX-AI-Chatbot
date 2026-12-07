@@ -81,6 +81,7 @@
 
 .hawx-code-block {
   margin: 0.85em 0;
+  max-width: 100%;
   border-radius: 12px;
   overflow: hidden;
   border: 1px solid rgba(148, 163, 184, 0.2);
@@ -128,6 +129,7 @@
   margin: 0;
   padding: 0.9rem 1rem;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.84rem;
   line-height: 1.55;
